@@ -12,6 +12,7 @@
 | --- | --- | --- |
 | `loan-calculator/` | 대출 추가 상환 계산기 | 공유 미리보기(OG) 이미지 |
 | `together-quiz/` | together-quiz | 공유 미리보기(OG) 이미지 |
+| `money-poll/` | 보통얼마? | 공유 미리보기(OG) 이미지 |
 
 ## 규칙
 
